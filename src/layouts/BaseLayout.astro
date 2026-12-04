@@ -151,7 +151,7 @@ const faqJsonLd = {
 
     <slot name="head" />
 
-    <script is:inline type="application/ld+json" set:html={JSON.stringify(touristAttractionJsonLd)}></script>
+    {!path && <script is:inline type="application/ld+json" set:html={JSON.stringify(touristAttractionJsonLd)}></script>}
     {faqEntities.length > 0 && (
       <script is:inline type="application/ld+json" set:html={JSON.stringify(faqJsonLd)}></script>
     )}
