@@ -7,6 +7,9 @@ interface Props {
 }
 
 const { guide } = Astro.props;
+const mapUrl = guide.location
+  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.h1 + ', ' + guide.location + ', Chile')}`
+  : null;
 const related = (guide.related ?? [])
   .map((slug) => ({ slug, title: guides[slug]?.h1 ?? slug }))
   .filter((r) => r.title !== r.slug);
@@ -23,6 +26,19 @@ const related = (guide.related ?? [])
     <h1 class="font-display text-3xl sm:text-5xl font-bold mb-4" style="color: var(--text-primary);">{guide.h1}</h1>
     <p class="text-lg leading-relaxed mb-10" style="color: var(--text-secondary);">{guide.intro}</p>
 
+    {guide.photo && (
+      <figure class="mb-10">
+        <img src={guide.photo} alt={guide.h1} class="w-full rounded-2xl" loading="lazy" />
+        {guide.photoCredit && <figcaption class="mt-2 text-sm"><a href={guide.photoCredit}>Fuente de la fotografía</a></figcaption>}
+      </figure>
+    )}
+    {mapUrl && (
+      <div class="mb-8">
+        <p>{guide.location}</p>
+        <a href={mapUrl} style="color: var(--accent);">Ver este lugar en Google Maps</a>
+      </div>
+    )}
+    {guide.source && <p class="mb-8"><a href={guide.source} style="color: var(--accent);">Información turística de Villarrica</a></p>}
     <div class="space-y-8">
       {guide.sections.map((s) => (
         <div>
