@@ -57,7 +57,7 @@
       "mapQuery": "Playa Chica de Licán Ray, Costanera Felipe Manquel, Licán Ray, Villarrica, Chile"
     },
     "detail": {
-      "management": "The Lago Panguipulli Harbor Master's Office publishes bathroom authorizations by sectors; The pier and the bathing areas have different uses.",
+      "management": "The Lake Panguipulli Harbour Master's Office announces which stretches are approved for swimming. The pier and swimming areas serve different purposes.",
       "context": "Look for El Escorial from the eastern shore: its dark profile contrasts with the tree-covered peninsula.",
       "tip": "Take the walk from Felipe Manquel and return along the street, without crossing the boarding areas.",
       "faq": {
@@ -68,7 +68,7 @@
     },
     "practical": {
       "kind": "Beach and lake walk",
-      "hours": "Walk the shore during the day. For the bathroom, follow the sectors enabled in the local signage.",
+      "hours": "Walk the shore during daylight. For swimming, use the designated areas shown on local signs.",
       "fee": "The shore walk does not require a ticket; The nautical tours are contracted separately.",
       "stay": "Licán Ray, near Felipe Manquel, to return on foot after the walk.",
       "notice": "Keep the pedestrian route and boat access separate.",
@@ -261,7 +261,7 @@
           "body": "Use Playa Grande as a starting point. There you can ask about kayak rental or a tour that includes the Stone Arch. Arrival at the arch is done by boat."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "From Playa Grande, the route described by Turismo Villarrica follows the shore to the right looking at the lake. Ask the operator to point out the bow to you from the water."
         },
         {
@@ -337,7 +337,7 @@
         },
         {
           "heading": "Access from Licán Ray",
-          "body": "Take the route towards Villarrica and continue towards the Pinohuacho sector. Tourism Villarrica places the sector 17 km from Licán Ray. The climb on foot begins at the Capucha Shelter."
+          "body": "Take the route towards Villarrica and continue towards the Pinohuacho sector. Tourism Villarrica places the sector 17 km from Licán Ray. The climb on foot begins at the Refugio Capucha."
         },
         {
           "heading": "Trail",
@@ -355,7 +355,7 @@
         },
         {
           "q": "Where does the walk start from?",
-          "a": "From the Hood Shelter, at the base of the sector."
+          "a": "From the Refugio Capucha, at the base of the sector."
         },
         {
           "q": "How much do you walk?",
@@ -397,7 +397,7 @@
       "notice": "Separate the climb by about 50 minutes from the descent time and bring water.",
       "faq": {
         "q": "Does it fit into a quick road stop?",
-        "a": "Leave time to walk from the Capucha Shelter to the viewpoint and back."
+        "a": "Leave time to walk from the Refugio Capucha to the viewpoint and back."
       }
     }
   },
@@ -500,7 +500,7 @@
           "body": "Follow General Urrutia from the lake area to the plaza. The tourist office serves this sector."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Cross the paths of the square and continue towards the waterfront along General Urrutia."
         },
         {
@@ -578,7 +578,7 @@
           "body": "Take the road between Licán Ray and Coñaripe and look for the signposted access to Pucura."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the accessible riverside and leave time to continue to Coñaripe by road."
         },
         {
@@ -657,7 +657,7 @@
           "body": "From the center of Coñaripe follow the streets that go down towards Calafquén."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the edge of the lake from the town and return through the same exit to continue towards the hot springs."
         },
         {
@@ -737,7 +737,7 @@
           "body": "Leave Coñaripe towards Liquiñe and arrange access to the lake with the provider you are going to use."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Dedicate the route to the submerged forest sector and return through the agreed access."
         },
         {
@@ -815,7 +815,7 @@
           "body": "From Coñaripe take the road to Los Cajones and save the location published by the site."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Enter through the reception and walk along the walkways in sections before choosing a pool."
         },
         {
@@ -894,7 +894,7 @@
           "body": "Take the Los Cajones road and follow the signs for the Vergara complex."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Stop by reception first and ask which pools are included in your ticket."
         },
         {
@@ -974,7 +974,7 @@
           "body": "The operator indicates 19 km from the town along the road to Villarrica National Park."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Separate transfer time from bathroom time and stop by the reception to see the authorized areas."
         },
         {
@@ -1052,7 +1052,7 @@
           "body": "From Coñaripe follow the road towards Liquiñe and search for the destination by the full name of the hotel."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Choose between a thermal visit and a pre-trip stay. Ask which pools your modality includes."
         },
         {
@@ -1131,7 +1131,7 @@
           "body": "Go down from the center towards the promenade next to Lake Panguipulli."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the pedestrian promenade and return towards the center to connect with the parish."
         },
         {
@@ -1209,7 +1209,7 @@
           "body": "Search for the temple by its full name in the center of Panguipulli."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Start from the façade and continue on foot towards the waterfront. If there is a celebration, leave the inner observation for another time."
         },
         {
@@ -1287,7 +1287,7 @@
           "body": "Locate the house before leaving and check the headquarters when inquiring about a specific activity."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Start with the exterior of the heritage house. Reserve the interior visit for an activity advertised on the billboard."
         },
         {
@@ -1365,7 +1365,7 @@
           "body": "Enter Choshuenco and continue towards the lake shore from the streets of the town."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the edge of the beach and return to the center before taking the detour towards Enco."
         },
         {
@@ -1445,7 +1445,7 @@
           "body": "Enter through Choshuenco towards Enco following the current CONAF indications."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Go through the entrance control and only choose a trail enabled for the conditions of the day."
         },
         {
@@ -1524,7 +1524,7 @@
           "body": "Look for the Huilo Huilo Portal on the route to Neltume and Puerto Fuy."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "From the portal, follow the marked path to the enabled viewpoint and return along the marked circuit."
         },
         {
@@ -1601,7 +1601,7 @@
           "body": "In Neltume, look for the cultural center by its full name and recognize the mural on its façade."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Start with the exterior and dedicate the interior visit to the museum's stories and objects."
         },
         {
@@ -1679,7 +1679,7 @@
           "body": "Follow the road from Neltume to the lake terminal of Puerto Fuy."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Observe the pier from the pedestrian area. If you are going to cross, plan the time of boarding and return."
         },
         {
@@ -1758,7 +1758,7 @@
           "body": "Look for the Lago Neltume sector and the specific access point for your activity before making a detour."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Dedicate your stop to the riverside or a guided outing. Return through the agreed access without crossing private property."
         },
         {
@@ -1835,7 +1835,7 @@
           "body": "Start in Julio Zegers with General Urrutia or enter from the end that connects with CH-199."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the pedestrian side and use its small squares to stop in front of the lake."
         },
         {
@@ -1913,7 +1913,7 @@
           "body": "Search for the cathedral by its full name in Villarrica and connect it on foot to the central streets."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "First look at the façade and its relationship with the street. To enter, check the worship schedule."
         },
         {
@@ -1991,7 +1991,7 @@
           "body": "Set the destination as Mercado Fritz de Villarrica and book this ride for business hours."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Browse the stalls first; Leave time to stop to eat or chat with the artisans."
         },
         {
@@ -2069,7 +2069,7 @@
           "body": "Search for the municipal museum by its full name and check its opening before organizing your tour."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Spend time reading the cards in the display cases and compare the shapes of the pottery."
         },
         {
@@ -2147,7 +2147,7 @@
           "body": "From Pucón take the route towards Caburgua and look for the Ojos enabled entrance."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Follow the walkways from the access and visit the circuit's viewpoints, including the perspective towards the Blue Lagoon if it is enabled."
         },
         {
@@ -2226,7 +2226,7 @@
           "body": "From Pucón follow the route to the official access indicated by CONAF and confirm your pass before leaving."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "At the entrance ask for the status of the trails. Choose the circuit that fits your return time."
         },
         {
@@ -2304,7 +2304,7 @@
           "body": "From the center of Pucón walk towards the shore of the lake following the streets that lead to Playa Grande."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the stretch of beach near the center and return through the same access if you are going to continue the urban visit."
         },
         {
@@ -2382,7 +2382,7 @@
           "body": "From Pucón take the road to Caburgua and follow the signs for the specific access to Playa Blanca."
         },
         {
-          "heading": "Tour",
+          "heading": "Suggested route",
           "body": "Walk along the accessible shore and leave the Ojos del Caburgua for a separate stop on the road."
         },
         {
