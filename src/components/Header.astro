@@ -4,11 +4,11 @@ import { getI18n, languagesList, languages } from '../i18n/ui';
 const { lang, t, messages } = getI18n(Astro.url);
 const h = messages.header;
 const common = messages.common;
-const currentPath = Astro.url.pathname;
+const { esOnly = false } = Astro.props;
 
 // keep the same page route (e.g. /es/privacy-policy) when switching language
 const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
-const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
+const switchTo = (l: string) => (pageSeg && (!esOnly || l === lang) ? `/${l}/${pageSeg}` : `/${l}`);
 ---
 
 <header class="sticky top-0 z-50 backdrop-blur" style="background: color-mix(in srgb, var(--bg-primary) 85%, transparent); border-bottom: 1px solid var(--border-color);">

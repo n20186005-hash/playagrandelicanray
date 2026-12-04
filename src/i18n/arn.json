@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "Playa Grande Lican-Ray nütram: kura antü ka mapuche newen",
-    "description": "Playa Grande Lican-Ray nütram küme: overview, chumküpa, Essential Guide, kuyfi ka mapuche newen, ta'anga ka porandu Araucanía mew."
+    "description": "Playa Grande Lican-Ray nütram küme: chumküpa, küpa reko, kuyfi ka mapuche newen, ta'anga ka porandu Araucanía mew."
   },
   "header": {
     "siteName": "Playa Grande Lican-Ray",
-    "home": "Overview",
-    "visit": "Overview",
+    "home": "Küpa ruka",
+    "visit": "Nütram",
     "transport": "Chumküpa",
-    "guide": "Guide",
+    "guide": "Küpa reko",
     "history": "Kuyfi ka newen",
     "gallery": "Ta'anga",
     "reviews": "Chewü nütram",
@@ -26,7 +26,7 @@
     "rating": "4.6 (19.187)",
     "reviewCount": "Chewü nütram 19.187",
     "hours": "Kom antü, 24 hora",
-    "openMaps": "Get Directions",
+    "openMaps": "Google Maps echë",
     "mapsUrl": "https://maps.app.goo.gl/e9zGKMD1ovufKeSS8",
     "tags": ["Entrada küme", "Ruka chewü püle", "24 hora"],
     "routeCta": {
