@@ -1,3 +1,5 @@
+import { regionalGuides } from './regional-guides';
+
 export interface GuideSection {
   heading: string;
   body: string;
@@ -22,6 +24,7 @@ export interface EsGuide {
   mapLabel?: string;
   photo?: string;
   photoCredit?: string;
+  photoCreditLabel?: string;
   source?: string;
 }
 
@@ -546,4 +549,5 @@ export const guides: Record<string, EsGuide> = {
       "playa-chica-lican-ray"
     ]
   },
+  ...regionalGuides,
 };

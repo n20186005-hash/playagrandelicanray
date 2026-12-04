@@ -29,7 +29,7 @@ const related = (guide.related ?? [])
     {guide.photo && (
       <figure class="mb-10">
         <img src={guide.photo} alt={guide.h1} class="w-full rounded-2xl" loading="lazy" />
-        {guide.photoCredit && <figcaption class="mt-2 text-sm"><a href={guide.photoCredit}>Fuente de la fotografía</a></figcaption>}
+        {guide.photoCredit && <figcaption class="mt-2 text-sm"><a href={guide.photoCredit}>{guide.photoCreditLabel ?? 'Fuente de la fotografía'}</a></figcaption>}
       </figure>
     )}
     {mapUrl && (
@@ -38,7 +38,7 @@ const related = (guide.related ?? [])
         <a href={mapUrl} style="color: var(--accent);">{guide.mapLabel ?? 'Ver este lugar en Google Maps'}</a>
       </div>
     )}
-    {guide.source && <p class="mb-8"><a href={guide.source} style="color: var(--accent);">Información turística de Villarrica</a></p>}
+    {guide.source && <p class="mb-8"><a href={guide.source} style="color: var(--accent);">Información de la visita</a></p>}
     <div class="space-y-8">
       {guide.sections.map((s) => (
         <div>
