@@ -17,6 +17,10 @@ export interface EsGuide {
   sections: GuideSection[];
   faqs: GuideFaq[];
   related: string[];
+  location?: string;
+  photo?: string;
+  photoCredit?: string;
+  source?: string;
 }
 
 export const guides: Record<string, EsGuide> = {
@@ -206,5 +210,115 @@ export const guides: Record<string, EsGuide> = {
       },
     ],
     related: ['como-llegar-playa-grande-lican-ray', 'puente-flotante-lican-ray', 'playa-grande-vs-playa-chica-lican-ray'],
+  },
+  "playa-chica-lican-ray": {
+    "slug": "playa-chica-lican-ray",
+    "h1": "Playa Chica de Licán Ray",
+    "intro": "La orilla oriental de Licán Ray empieza al pie de la península Ziwilwe, junto al embarcadero, y continúa hacia el estero Melilahuén. Desde la costanera se distingue el Escorial al otro lado del agua.",
+    "location": "Costanera Felipe Manquel, Licán Ray, Villarrica",
+    "photo": "https://www.visitarchile.com/wp-content/uploads/2023/01/Playa-Chica-Lican-Ray..jpeg",
+    "photoCredit": "https://www.visitarchile.com/araucania/lican-ray/lican-ray-playa-chica/",
+    "source": "https://www.visitvillarrica.cl/lican-ray/playa-chica-1516748328_1516749015/",
+    "sections": [
+      {
+        "heading": "Información local",
+        "body": "La Oficina de Información Turística de la Municipalidad de Villarrica atiende en la plaza de Licán Ray. Allí puedes consultar por operadores de paseos lacustres."
+      },
+      {
+        "heading": "Cómo llegar",
+        "body": "Desde General Urrutia, baja hacia el lago y sigue la Costanera Felipe Manquel hacia el embarcadero."
+      },
+      {
+        "heading": "Paseo a pie",
+        "body": "Empieza junto al embarcadero, recorre la orilla hacia el Melilahuén y vuelve por la costanera. Deja la subida a Ziwilwe para el regreso si quieres combinar playa y sendero."
+      },
+      {
+        "heading": "Dónde sacar fotos",
+        "body": "Desde el lado del embarcadero, encuadra el agua con el Escorial al fondo. Desde la costanera, gira hacia la península para incluir el borde arbolado."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Qué lago bordea Playa Chica?",
+        "a": "El lago Calafquén."
+      },
+      {
+        "q": "¿Por qué calle se llega?",
+        "a": "Por la Costanera Felipe Manquel."
+      },
+      {
+        "q": "¿Dónde salen los paseos por el lago?",
+        "a": "Busca el embarcadero al pie de Ziwilwe y consulta allí las salidas."
+      },
+      {
+        "q": "¿Qué se ve hacia el este?",
+        "a": "La costa del Escorial y, con buena visibilidad, el volcán Lanín."
+      },
+      {
+        "q": "¿Qué otra visita queda junto a la playa?",
+        "a": "El acceso principal de la península Ziwilwe está en la misma costanera."
+      }
+    ],
+    "metaTitle": "Playa Chica de Licán Ray: acceso, recorrido y fotos",
+    "metaDescription": "La orilla oriental de Licán Ray empieza al pie de la península Ziwilwe, junto al embarcadero, y continúa hacia el estero Melilahuén. Desde la costanera se distingue el Escorial al otro lado del agua.",
+    "related": [
+      "peninsula-ziwilwe-lican-ray",
+      "como-llegar-playa-grande-lican-ray"
+    ]
+  },
+  "peninsula-ziwilwe-lican-ray": {
+    "slug": "peninsula-ziwilwe-lican-ray",
+    "h1": "Península Ziwilwe de Licán Ray",
+    "intro": "Ziwilwe se interna en el lago Calafquén entre Playa Grande y Playa Chica. Los senderos suben entre arrayanes y lingues hacia dos miradores que muestran el pueblo, el lago y sus islotes.",
+    "location": "Acceso por Costanera Felipe Manquel, Licán Ray, Villarrica",
+    "photo": "https://static.wixstatic.com/media/4b5ffb_79aa7c747b2748dea34fb7a9ac21e8d2~mv2.jpg/v1/fill/w_900%2Ch_506%2Cal_c%2Cq_85/4b5ffb_79aa7c747b2748dea34fb7a9ac21e8d2~mv2.jpg",
+    "photoCredit": "https://www.campingclubchile.cl/post/descubre-la-magia-de-la-pen%C3%ADnsula-de-lican-ray-en-el-coraz%C3%B3n-de-la-araucan%C3%ADa",
+    "source": "https://visitvillarrica.cl/lican-ray/peninsula-1516748328_1516749044/",
+    "sections": [
+      {
+        "heading": "Administración y cultura mapuche",
+        "body": "La guía turística municipal identifica a la comunidad indígena Rudecindo Ancalef como administradora del parque y describe el uso ceremonial histórico de la península."
+      },
+      {
+        "heading": "Acceso",
+        "body": "Empieza por la Costanera Felipe Manquel, junto a Playa Chica. En temporada alta el municipio también indica un acceso por Playa Grande."
+      },
+      {
+        "heading": "Recorrido por los miradores",
+        "body": "Sube por el sendero habilitado desde Playa Chica. Haz una parada en cada mirador para comparar la vista hacia el pueblo y hacia las islas. Planea el regreso por el acceso principal fuera de temporada alta."
+      },
+      {
+        "heading": "Dónde sacar fotos",
+        "body": "En el mirador, incluye las copas de los árboles en primer plano y deja espacio para los islotes. Desde Playa Chica puedes fotografiar el perfil de la península antes de entrar."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Por dónde se entra?",
+        "a": "Por la Costanera Felipe Manquel, junto a Playa Chica."
+      },
+      {
+        "q": "¿Cuántos miradores hay?",
+        "a": "La guía municipal señala dos."
+      },
+      {
+        "q": "¿Cuánto se eleva la península sobre el lago?",
+        "a": "El parque alcanza 52 metros sobre el nivel del lago."
+      },
+      {
+        "q": "¿Puedo salir por Playa Grande?",
+        "a": "La guía municipal señala ese segundo acceso en temporada alta."
+      },
+      {
+        "q": "¿Qué árboles se ven en el parque?",
+        "a": "Entre las especies nativas están el arrayán y el lingue."
+      }
+    ],
+    "metaTitle": "Península Ziwilwe de Licán Ray: acceso, recorrido y fotos",
+    "metaDescription": "Ziwilwe se interna en el lago Calafquén entre Playa Grande y Playa Chica. Los senderos suben entre arrayanes y lingues hacia dos miradores que muestran el pueblo, el lago y sus islotes.",
+    "related": [
+      "playa-chica-lican-ray",
+      "como-llegar-playa-grande-lican-ray"
+    ]
   },
 };
