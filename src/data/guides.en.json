@@ -626,7 +626,7 @@
     },
     "practical": {
       "kind": "Lake Beach",
-      "hours": "Make your stop in daylight and check the summer signs in the bathroom area.",
+      "hours": "Visit during daylight and read the signs marking the designated swimming area.",
       "fee": "The walk is done from the enabled access; Parking and services are consulted separately.",
       "stay": "Pucura if you are looking for proximity to the shore, or Coñaripe to connect with the hot springs.",
       "notice": "Use the marked accesses and keep the property entrances free.",
@@ -694,18 +694,18 @@
       "mapQuery": "Playa de Coñaripe, Coñaripe, Panguipulli, Chile"
     },
     "detail": {
-      "management": "The Municipality of Panguipulli participates in the authorization of bathroom sectors; The Port Captaincy publishes the classification by season.",
+      "management": "The Municipality of Panguipulli helps prepare swimming areas. The harbour authority publishes their status each season.",
       "context": "From the eastern end of Calafquén there is a longitudinal perspective of the lake and towards the Villarrica volcano.",
       "tip": "Make the beach stop before leaving the town towards the thermal route.",
       "faq": {
-        "q": "Where do I check the bathroom sector?",
+        "q": "Where can I check which areas are open for swimming?",
         "a": "Read the beach signage when you arrive: authorization is published by sectors."
       },
       "managementSource": "https://www.directemar.cl/directemar/site/docs/20231218/20231218162814/12250_1_pan.pdf"
     },
     "practical": {
       "kind": "Lake beach and town walk",
-      "hours": "Walk the riverside by day; Check on site which bathroom sectors are enabled.",
+      "hours": "Walk the lakeshore during daylight and check on site which areas are open for swimming.",
       "fee": "The walk along the edge of the town is done from its public accesses.",
       "stay": "Coñaripe, walking distance from the beach, to combine lake and thermal corridor.",
       "notice": "Observe the signage for each sector before entering the water.",
@@ -853,7 +853,7 @@
     },
     "detail": {
       "management": "Termas Martini manages reservations and visits to the facility formerly known as Termas Geométricas.",
-      "context": "The red walkways turn the movement between bathrooms into part of the architecture of the ravine.",
+      "context": "Red walkways link the thermal pools and form part of the architecture of the ravine.",
       "tip": "Book first and save the route to Los Cajones before leaving Coñaripe.",
       "faq": {
         "q": "What name am I looking for on the reservation website?",
@@ -935,7 +935,7 @@
       "context": "Observe how the pool and its edges organize the view towards the vegetation, especially from the rest areas.",
       "tip": "Ask reception which pools your ticket covers and leave accommodation as a separate decision.",
       "faq": {
-        "q": "Do I have to reserve a cabin to inquire about a bathroom?",
+        "q": "Do I have to book a cabin to use the thermal pools?",
         "a": "Ask the venue about the type of thermal visit and what it includes."
       }
     },
@@ -975,7 +975,7 @@
         },
         {
           "heading": "Suggested route",
-          "body": "Separate transfer time from bathroom time and stop by the reception to see the authorized areas."
+          "body": "Allow separate time for the drive and the thermal pools. Check at reception which areas are open."
         },
         {
           "heading": "Where to take photos",
@@ -993,7 +993,7 @@
         },
         {
           "q": "Where do I start the tour?",
-          "a": "Separate transfer time from bathroom time and stop by the reception to see the authorized areas."
+          "a": "Allow separate time for the drive and the thermal pools. Check at reception which areas are open."
         },
         {
           "q": "What is the recommended access?",
@@ -1012,7 +1012,7 @@
     },
     "detail": {
       "management": "Termas El Rincón publishes the visiting conditions of its own premises.",
-      "context": "The steam and the proximity of the forest are the main visual contrast of the outdoor bathroom.",
+      "context": "Steam from the outdoor pools contrasts with the surrounding forest.",
       "tip": "Calculate separately the stretch of road from Coñaripe and your stay at the pools.",
       "faq": {
         "q": "Is it the entrance to the national park?",
@@ -1099,7 +1099,7 @@
     },
     "practical": {
       "kind": "Hotel and thermal pools",
-      "hours": "Select an available day by activating the operator's Full Day input.",
+      "hours": "Activate your full-day ticket through the operator and select an available date.",
       "fee": "The Full Day ticket is purchased per person; Room reservation is another modality.",
       "stay": "Coñaripe for a round trip, or the hotel itself if you prefer to sleep on the premises.",
       "notice": "If you purchase an undated ticket, activate it for the chosen day before traveling.",
