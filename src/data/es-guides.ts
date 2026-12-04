@@ -18,6 +18,8 @@ export interface EsGuide {
   faqs: GuideFaq[];
   related: string[];
   location?: string;
+  mapQuery?: string;
+  mapLabel?: string;
   photo?: string;
   photoCredit?: string;
   source?: string;
@@ -319,6 +321,229 @@ export const guides: Record<string, EsGuide> = {
     "related": [
       "playa-chica-lican-ray",
       "como-llegar-playa-grande-lican-ray"
+    ]
+  },
+  "feria-sausalito-lican-ray": {
+    "slug": "feria-sausalito-lican-ray",
+    "h1": "Feria Libre Sausalito de Licán Ray",
+    "location": "Cacique Millañanco 250, Licán Ray, Villarrica",
+    "source": "https://www.visitvillarrica.cl/lican-ray/feria-sausalito-1516748328_1734529244/",
+    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1734529244/111734529838641.jpg",
+    "photoCredit": "https://www.visitvillarrica.cl/lican-ray/feria-sausalito-1516748328_1734529244/",
+    "intro": "En la Feria Libre Sausalito, los puestos de hortalizas y frutas comparten espacio con conservas, tejidos de lana y artesanía en madera.",
+    "metaTitle": "Feria Libre Sausalito de Licán Ray: ubicación, visita y fotos",
+    "metaDescription": "En la Feria Libre Sausalito, los puestos de hortalizas y frutas comparten espacio con conservas, tejidos de lana y artesanía en madera.",
+    "sections": [
+      {
+        "heading": "Historia y organización",
+        "body": "La guía de Villarrica recoge más de cinco décadas de actividad de la feria y señala la participación de alrededor de 70 socios."
+      },
+      {
+        "heading": "Cómo llegar",
+        "body": "Busca la Feria Libre Sausalito en Cacique Millañanco 250. Guarda el nombre completo para distinguirla de las ferias artesanales del balneario."
+      },
+      {
+        "heading": "Qué mirar en los puestos",
+        "body": "Da una primera vuelta para ver las frutas y verduras de temporada. Luego compara los productos elaborados localmente, desde mermeladas hasta piezas de madera y lana."
+      },
+      {
+        "heading": "Fotografía y paseo",
+        "body": "Pide permiso antes de fotografiar a los vendedores. Para una imagen de detalle, encuadra las cajas de productos y la cubierta del puesto. Puedes continuar el paseo hacia Playa Chica."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿En qué calle está?",
+        "a": "Cacique Millañanco 250, Licán Ray."
+      },
+      {
+        "q": "¿Qué productos frescos se venden?",
+        "a": "Frutas y hortalizas de la zona."
+      },
+      {
+        "q": "¿Hay artesanía?",
+        "a": "Sí, la guía local menciona trabajos en lana y madera."
+      },
+      {
+        "q": "¿Qué productos elaborados se encuentran?",
+        "a": "Los puestos incluyen conservas y mermeladas."
+      },
+      {
+        "q": "¿Qué paseo puedo combinar con la feria?",
+        "a": "Continúa hacia la Costanera Felipe Manquel y Playa Chica."
+      }
+    ],
+    "related": [
+      "playa-chica-lican-ray",
+      "como-llegar-playa-grande-lican-ray"
+    ]
+  },
+  "arco-de-piedra-lican-ray": {
+    "slug": "arco-de-piedra-lican-ray",
+    "h1": "Arco de Piedra de Licán Ray",
+    "location": "Lago Calafquén, junto a Playa Grande, Licán Ray, Villarrica",
+    "mapQuery": "Playa Grande de Licán Ray, Villarrica, Chile",
+    "mapLabel": "Ver punto de partida en Google Maps",
+    "source": "https://www.visitvillarrica.cl/que-visitar/arco-de-piedra-lican-ray-1516649512_1673531272/",
+    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1673531272/1673531755.jpg",
+    "photoCredit": "https://www.visitvillarrica.cl/que-visitar/arco-de-piedra-lican-ray-1516649512_1673531272/",
+    "intro": "El Arco de Piedra se abre en una formación rocosa cubierta de vegetación a orillas del lago Calafquén. La excursión comienza en Playa Grande y continúa por agua.",
+    "metaTitle": "Arco de Piedra de Licán Ray: ubicación, visita y fotos",
+    "metaDescription": "El Arco de Piedra se abre en una formación rocosa cubierta de vegetación a orillas del lago Calafquén. La excursión comienza en Playa Grande y continúa por agua.",
+    "sections": [
+      {
+        "heading": "Cómo se formó",
+        "body": "La erosión fue abriendo un paso en la roca. Desde el agua se distinguen el perfil de la abertura, la vegetación superior y el contraste con el lago."
+      },
+      {
+        "heading": "Cómo llegar",
+        "body": "Usa Playa Grande como punto de partida. Allí puedes preguntar por alquiler de kayak o por un paseo que incluya el Arco de Piedra. La llegada al arco se hace en embarcación."
+      },
+      {
+        "heading": "Recorrido",
+        "body": "Desde Playa Grande, la ruta descrita por Turismo Villarrica sigue la ribera hacia la derecha mirando el lago. Pide al operador que te señale el arco desde el agua."
+      },
+      {
+        "heading": "Dónde sacar fotos",
+        "body": "Busca una vista de frente para destacar la abertura. Desde un ángulo lateral, la roca y su vegetación se distinguen mejor del fondo del lago."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Se llega caminando hasta el arco?",
+        "a": "El acceso al arco es por agua."
+      },
+      {
+        "q": "¿Dónde comienza el paseo?",
+        "a": "En el sector de Playa Grande de Licán Ray."
+      },
+      {
+        "q": "¿Qué embarcaciones se usan?",
+        "a": "La guía local menciona kayak, catamarán y bicicleta acuática."
+      },
+      {
+        "q": "¿En qué lago está?",
+        "a": "En el lago Calafquén."
+      },
+      {
+        "q": "¿Qué distingue al arco?",
+        "a": "La abertura erosionada en la roca, bajo una cubierta de vegetación."
+      }
+    ],
+    "related": [
+      "peninsula-ziwilwe-lican-ray",
+      "como-llegar-playa-grande-lican-ray"
+    ]
+  },
+  "mirador-pino-huacho": {
+    "slug": "mirador-pino-huacho",
+    "h1": "Mirador Pino Huacho",
+    "location": "Sector Pinohuacho, comuna de Villarrica",
+    "source": "https://www.visitvillarrica.cl/lican-ray/mirador-pino-huacho-1516748328_1734528758/",
+    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1673532616/1673532741.jpg",
+    "photoCredit": "https://www.visitvillarrica.cl/que-visitar/mirador-pino-huacho-1516640066_1673532616/",
+    "intro": "Un sendero entre coigües sube a un mirador de madera que enmarca el volcán Villarrica. Desde el sector también se abre la vista hacia los lagos Calafquén y Panguipulli.",
+    "metaTitle": "Mirador Pino Huacho: ubicación, visita y fotos",
+    "metaDescription": "Un sendero entre coigües sube a un mirador de madera que enmarca el volcán Villarrica. Desde el sector también se abre la vista hacia los lagos Calafquén y Panguipulli.",
+    "sections": [
+      {
+        "heading": "Arquitectura",
+        "body": "El arquitecto Rodrigo Sheward y la familia Vásquez construyeron el mirador en 2006. Observa cómo la estructura de madera convierte el paisaje en el centro de la visita."
+      },
+      {
+        "heading": "Acceso desde Licán Ray",
+        "body": "Toma la ruta hacia Villarrica y continúa hacia el sector Pinohuacho. Turismo Villarrica sitúa el sector a 17 km de Licán Ray. La subida a pie comienza en el Refugio Capucha."
+      },
+      {
+        "heading": "Sendero",
+        "body": "El Departamento de Educación Municipal describe unos 1,7 km de sendero desde la base y unos 50 minutos de subida. Lleva calzado con agarre y reserva tiempo para bajar por el mismo camino."
+      },
+      {
+        "heading": "Dónde sacar fotos",
+        "body": "Desde el interior del mirador, usa el marco de madera para recortar la silueta del volcán. Desde fuera, toma una imagen más abierta que muestre la estructura junto al bosque."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿En qué comuna queda?",
+        "a": "En Villarrica, en el sector rural Pinohuacho."
+      },
+      {
+        "q": "¿Desde dónde empieza la caminata?",
+        "a": "Desde el Refugio Capucha, en la base del sector."
+      },
+      {
+        "q": "¿Cuánto se camina?",
+        "a": "El recorrido de subida descrito por el municipio mide unos 1,7 km."
+      },
+      {
+        "q": "¿Qué volcán se ve?",
+        "a": "El volcán Villarrica."
+      },
+      {
+        "q": "¿Qué lagos se ven desde el sector?",
+        "a": "Calafquén y Panguipulli."
+      }
+    ],
+    "related": [
+      "peninsula-ziwilwe-lican-ray",
+      "como-llegar-playa-grande-lican-ray"
+    ]
+  },
+  "iglesia-san-francisco-lican-ray": {
+    "slug": "iglesia-san-francisco-lican-ray",
+    "h1": "Iglesia San Francisco de Licán Ray",
+    "metaTitle": "Iglesia San Francisco de Licán Ray: capilla histórica y ubicación",
+    "metaDescription": "Al final de Cacique Cariman se encuentra la primera iglesia de Licán Ray, una capilla de 1910 que conserva la línea de madera y tejuelas descrita por la guía municipal.",
+    "intro": "Al final de Cacique Cariman se encuentra la primera iglesia de Licán Ray, una capilla de 1910 que conserva la línea de madera y tejuelas descrita por la guía municipal.",
+    "location": "Final de calle Cacique Cariman, Licán Ray, Villarrica",
+    "mapQuery": "Convento Reina de los Ángeles Mater Dei, Licán Ray, Villarrica, Chile",
+    "photo": "https://www.visitarchile.com/wp-content/uploads/2024/03/Iglesia-San-Francisco-de-Lican-Ray-650x488.jpg",
+    "photoCredit": "https://www.visitarchile.com/araucania/villarrica/arquitectura-68/iglesia-san-francisco-de-lican-ray/",
+    "source": "https://www.visitvillarrica.cl/lican-ray/iglesia-san-francisco-1516748328_1516748925/",
+    "sections": [
+      {
+        "heading": "Convento Reina de los Ángeles",
+        "body": "La guía turística de Villarrica sitúa la capilla histórica dentro del convento que alberga a la Congregación Mater Dei."
+      },
+      {
+        "heading": "Arquitectura",
+        "body": "Desde la calle, fíjate en las tejuelas y en la carpintería exterior. La madera local es uno de los rasgos que la distingue de la iglesia parroquial actual."
+      },
+      {
+        "heading": "Cómo llegar y visitar",
+        "body": "Sigue la calle Cacique Cariman hasta el final. Empieza por el exterior desde la vía pública. Para una visita interior, pregunta por el acceso en el convento."
+      },
+      {
+        "heading": "Fotografía",
+        "body": "Desde la calle, busca un ángulo oblicuo que permita ver el volumen lateral y la fachada. La fotografía histórica de esta página está acreditada a Francisco Javier."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿De qué año es la capilla?",
+        "a": "La guía municipal fecha su construcción en 1910."
+      },
+      {
+        "q": "¿En qué calle está?",
+        "a": "Al final de la calle Cacique Cariman, en Licán Ray."
+      },
+      {
+        "q": "¿Qué elementos destacan en el edificio?",
+        "a": "Las maderas de la zona y el revestimiento de tejuelas."
+      },
+      {
+        "q": "¿A qué recinto pertenece?",
+        "a": "Al Convento Reina de los Ángeles, sede de la Congregación Mater Dei."
+      },
+      {
+        "q": "¿Cómo organizo una visita interior?",
+        "a": "Consulta el acceso en el convento. El exterior se puede observar desde la calle."
+      }
+    ],
+    "related": [
+      "feria-sausalito-lican-ray",
+      "playa-chica-lican-ray"
     ]
   },
 };
