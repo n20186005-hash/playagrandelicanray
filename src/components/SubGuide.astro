@@ -1,15 +1,19 @@
 ---
 import type { EsGuide } from '../data/es-guides';
 import { guides } from '../data/es-guides';
+import type { visitDetails } from '../data/visit-details';
 
 interface Props {
   guide: EsGuide;
+  detail?: (typeof visitDetails)[string];
+  faqs: EsGuide['faqs'];
 }
 
-const { guide } = Astro.props;
-const mapUrl = guide.location
-  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.mapQuery ?? `${guide.h1}, ${guide.location}, Chile`)}`
-  : null;
+const { guide, detail, faqs } = Astro.props;
+const mapSearch = (query: string) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+const mapUrl = guide.location ? mapSearch(guide.mapQuery ?? `${guide.h1}, ${guide.location}, Chile`) : null;
+const departureUrl = guide.departureQuery ? mapSearch(guide.departureQuery) : null;
 const related = (guide.related ?? [])
   .map((slug) => ({ slug, title: guides[slug]?.h1 ?? slug }))
   .filter((r) => r.title !== r.slug);
@@ -26,24 +30,49 @@ const related = (guide.related ?? [])
     <h1 class="font-display text-3xl sm:text-5xl font-bold mb-4" style="color: var(--text-primary);">{guide.h1}</h1>
     <p class="text-lg leading-relaxed mb-10" style="color: var(--text-secondary);">{guide.intro}</p>
 
+    {mapUrl && (
+      <a href={mapUrl} class="inline-block mb-8" style="color: var(--accent);">
+        Ver {guide.h1} en Google Maps
+      </a>
+    )}
+
+    {detail && (
+      <section class="mb-10 p-6 rounded-2xl border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
+        <h2 class="font-display text-2xl font-semibold mb-3">Acerca de {guide.h1}</h2>
+        <p class="leading-relaxed">{detail.management}</p>
+        <p class="leading-relaxed mt-3">{detail.context}</p>
+        <a href={detail.managementSource ?? guide.source} class="inline-block mt-3 text-sm" style="color: var(--accent);">Fuente de información</a>
+      </section>
+    )}
+
     {guide.photo && (
       <figure class="mb-10">
         <img src={guide.photo} alt={guide.h1} class="w-full rounded-2xl" loading="lazy" />
         {guide.photoCredit && <figcaption class="mt-2 text-sm"><a href={guide.photoCredit}>{guide.photoCreditLabel ?? 'Fuente de la fotografía'}</a></figcaption>}
       </figure>
     )}
-    {mapUrl && (
-      <div class="mb-8">
-        <p>{guide.location}</p>
-        <a href={mapUrl} style="color: var(--accent);">{guide.mapLabel ?? 'Ver este lugar en Google Maps'}</a>
-      </div>
-    )}
     {guide.source && <p class="mb-8"><a href={guide.source} style="color: var(--accent);">Información de la visita</a></p>}
+    {detail && (
+      <section class="mb-8">
+        <h2 class="font-display text-2xl font-semibold mb-3">Antes de salir</h2>
+        <p class="leading-relaxed">{detail.tip}</p>
+        <dl class="mt-4">
+          <dt class="font-semibold">Ubicación</dt>
+          <dd>{guide.location}</dd>
+        </dl>
+      </section>
+    )}
     <div class="space-y-8">
       {guide.sections.map((s) => (
         <div>
           <h2 class="font-display text-2xl font-semibold mb-3" style="color: var(--text-primary);">{s.heading}</h2>
-          <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{s.body}</p>
+          {detail && (s.heading === 'Recorrido' || s.heading.startsWith('Recorrido por') || s.heading === 'Paseo a pie') ? (
+            <ol class="list-decimal pl-5 space-y-2 leading-relaxed" style="color: var(--text-secondary);">
+              {s.body.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÜÑ])/u).map((step) => <li>{step}</li>)}
+            </ol>
+          ) : (
+            <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{s.body}</p>
+          )}
         </div>
       ))}
     </div>
@@ -51,7 +80,7 @@ const related = (guide.related ?? [])
     <div class="mt-12 rounded-2xl p-6 border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
       <h2 class="font-display text-2xl font-semibold mb-5" style="color: var(--text-primary);">Preguntas frecuentes</h2>
       <div class="space-y-5">
-        {guide.faqs.map((f) => (
+        {faqs.map((f) => (
           <div>
             <h3 class="font-semibold mb-1" style="color: var(--text-primary);">{f.q}</h3>
             <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{f.a}</p>
@@ -59,6 +88,19 @@ const related = (guide.related ?? [])
         ))}
       </div>
     </div>
+
+    {mapUrl && (
+      <section class="mt-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">Ubicación y mapa</h2>
+        <p>{guide.location}</p>
+        <a href={mapUrl} class="inline-block mt-2" style="color: var(--accent);">
+          {guide.h1} en Google Maps
+        </a>
+        {departureUrl && (
+          <p class="mt-2"><a href={departureUrl} style="color: var(--accent);">Embarque en Playa Grande de Licán Ray</a></p>
+        )}
+      </section>
+    )}
 
     {related.length > 0 && (
       <div class="mt-12">

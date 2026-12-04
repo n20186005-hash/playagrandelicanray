@@ -8,7 +8,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Plaza de Armas de Licán Ray | Cómo llegar y qué ver",
     "metaDescription": "La plaza ocupa un cruce del pueblo entre General Urrutia, Esmeralda y las calles familiares del centro.",
     "intro": "La plaza ocupa un cruce del pueblo entre General Urrutia, Esmeralda y las calles familiares del centro.",
-    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1516748941/1676565820.jpg",
+    "photo": "/nearby/plaza-de-armas-lican-ray.webp",
     "photoCredit": "https://www.visitvillarrica.cl/lican-ray/plaza-de-armas-1516748328_1516748941/",
     "source": "https://www.visitvillarrica.cl/lican-ray/plaza-de-armas-1516748328_1516748941/",
     "sections": [
@@ -63,7 +63,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Playa Pucura | Cómo llegar y qué ver",
     "metaDescription": "Esta playa mira al lago Calafquén desde el tramo de ribera entre Licán Ray y Coñaripe.",
     "intro": "Esta playa mira al lago Calafquén desde el tramo de ribera entre Licán Ray y Coñaripe.",
-    "photo": "https://www.visitarchile.com/wp-content/uploads/2022/08/Playa-Pucura.jpg",
+    "photo": "/nearby/playa-pucura.webp",
     "photoCredit": "https://www.visitarchile.com/los-rios/conaripe/conaripe-playas/",
     "source": "https://www.playasdechile.com/playa-pucura/",
     "sections": [
@@ -118,10 +118,9 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Playa de Coñaripe | Cómo llegar y qué ver",
     "metaDescription": "La playa de Coñaripe ocupa el extremo oriental del lago Calafquén, con el volcán Villarrica al norte.",
     "intro": "La playa de Coñaripe ocupa el extremo oriental del lago Calafquén, con el volcán Villarrica al norte.",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/J27_909_Playa_Co%C3%B1aripe%2C_Volc%C3%A1n_Villarrica.jpg",
-    "photoCredit": "https://commons.wikimedia.org/wiki/File%3AJ27_909_Playa_Co%C3%B1aripe%2C_Volc%C3%A1n_Villarrica.jpg",
+    "photo": "/nearby/playa-conaripe.webp",
+    "photoCredit": "https://www.diariodevaldivia.cl/noticia/actualidad/2024/01/valdivianos-y-turistas-disfrutan-el-verano-2024-en-las-playas-de-la-region",
     "source": "https://www.suitip.cl/events/evergreen-playa-de-conaripe",
-    "photoCreditLabel": "Falk2 (CC BY-SA 4.0)",
     "sections": [
       {
         "heading": "Información para la visita",
@@ -174,7 +173,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Lago Pellaifa | Cómo llegar y qué ver",
     "metaDescription": "Los troncos que emergen del agua le dan al lago Pellaifa una silueta distinta a la del amplio Calafquén.",
     "intro": "Los troncos que emergen del agua le dan al lago Pellaifa una silueta distinta a la del amplio Calafquén.",
-    "photo": "https://s0.wklcdn.com/image_122/3664339/96855014/63225426.700x525.jpg",
+    "photo": "/nearby/lago-pellaifa.webp",
     "photoCredit": "https://es.wikiloc.com/rutas-coche/lago-pellaifa-96855012",
     "source": "https://corporacionlosrios.cl/wp-content/uploads/2025/03/Estrategia-de-Inversion-y-Marketing-en-Reserva-Nacional-Mocho-Choshuenco-y-su-Area-de-Influencia.pdf#page=58",
     "mapQuery": "Lago Pellaifa, Panguipulli, Chile",
@@ -230,7 +229,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Termas Martini, antes Termas Geométricas | Cómo llegar y qué ver",
     "metaDescription": "Las pasarelas rojas recorren una quebrada boscosa y conectan los pozones de este recinto termal.",
     "intro": "Las pasarelas rojas recorren una quebrada boscosa y conectan los pozones de este recinto termal.",
-    "photo": "https://storage.googleapis.com/chile-travel-newsite-static-content/2023/04/574740f8-geometricas.jpg",
+    "photo": "/nearby/termas-martini.webp",
     "photoCredit": "https://www.chile.travel/en/blog-en-2/7-hot-springs-where-you-can-disconnect-from-everything/",
     "source": "https://www.termasmartini.cl/contacto/",
     "sections": [
@@ -285,7 +284,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Termas Vergara | Cómo llegar y qué ver",
     "metaDescription": "Termas Vergara reúne piscinas y alojamiento en el camino termal que se interna desde Coñaripe.",
     "intro": "Termas Vergara reúne piscinas y alojamiento en el camino termal que se interna desde Coñaripe.",
-    "photo": "https://www.interpatagonia.com/plantillas/grandes/27414-00Gr.jpg",
+    "photo": "/nearby/termas-vergara.webp",
     "photoCredit": "https://www.interpatagonia.com/panguipulli/cabanas-termas-vergara.html",
     "source": "https://termasvergara.cl/",
     "sections": [
@@ -340,7 +339,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Termas El Rincón | Cómo llegar y qué ver",
     "metaDescription": "Las piscinas de El Rincón se sitúan en un entorno de bosque, al interior de Coñaripe.",
     "intro": "Las piscinas de El Rincón se sitúan en un entorno de bosque, al interior de Coñaripe.",
-    "photo": "https://www.interpatagonia.com/plantillas/grandes/27402-06Gr.jpg",
+    "photo": "/nearby/termas-el-rincon.webp",
     "photoCredit": "https://www.interpatagonia.com/conaripe/termas-el-rincon.html",
     "source": "https://termaselrincon.cl/preguntas-frecuentes/",
     "sections": [
@@ -395,7 +394,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Coñaripe Hotel & Termas | Cómo llegar y qué ver",
     "metaDescription": "Las piscinas de Coñaripe Hotel & Termas forman parte de un recinto con alojamiento en el corredor de Pellaifa.",
     "intro": "Las piscinas de Coñaripe Hotel & Termas forman parte de un recinto con alojamiento en el corredor de Pellaifa.",
-    "photo": "https://www.termasconaripe.cl/brand/experiencia-termas.jpg",
+    "photo": "/nearby/termas-conaripe.webp",
     "photoCredit": "https://www.termasconaripe.cl/",
     "source": "https://www.termasconaripe.cl/",
     "sections": [
@@ -450,7 +449,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Costanera de Panguipulli | Cómo llegar y qué ver",
     "metaDescription": "La costanera acerca el centro al lago y abre una perspectiva amplia sobre la ribera opuesta.",
     "intro": "La costanera acerca el centro al lago y abre una perspectiva amplia sobre la ribera opuesta.",
-    "photo": "https://www.mop.gob.cl/archivos/2025/06/subse-panguipulli-1024x682.jpeg",
+    "photo": "/nearby/costanera-panguipulli.webp",
     "photoCredit": "https://www.mop.gob.cl/subsecretario-mop-inaugura-nueva-costanera-de-panguipulli-con-mas-de-2-600-millones-de-inversion/",
     "source": "https://www.suitip.cl/events/evergreen-lago-panguipulli",
     "sections": [
@@ -505,7 +504,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Parroquia San Sebastián de Panguipulli | Cómo llegar y qué ver",
     "metaDescription": "Las dos torres del templo destacan en el centro de Panguipulli y hacen de la parroquia una parada arquitectónica en el paseo urbano.",
     "intro": "Las dos torres del templo destacan en el centro de Panguipulli y hacen de la parroquia una parada arquitectónica en el paseo urbano.",
-    "photo": "https://www.interpatagonia.com/panguipulli/imagenes/panguipulli-catedral2.webp",
+    "photo": "/nearby/parroquia-san-sebastian-panguipulli.webp",
     "photoCredit": "https://www.interpatagonia.com/panguipulli/fotos_i.html",
     "source": "https://parroquiapanguipulli.cl/contacto/",
     "sections": [
@@ -560,7 +559,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Casona Cultural de Panguipulli | Cómo llegar y qué ver",
     "metaDescription": "La Casona Cultural alberga exposiciones, conciertos y talleres de Amigos de Panguipulli.",
     "intro": "La Casona Cultural alberga exposiciones, conciertos y talleres de Amigos de Panguipulli.",
-    "photo": "https://amigosdepanguipulli.com/adelanto/wp-content/uploads/2024/01/casona-1-900x548.jpg",
+    "photo": "/nearby/casona-cultural-panguipulli.webp",
     "photoCredit": "https://amigosdepanguipulli.com/area/cultura-patrimonio/casona-cultural/",
     "source": "https://comunidadcreativalosrios.cultura.gob.cl/wp-content/uploads/2025/01/casona-cultural-de-panguipulli.pdf#page=1",
     "sections": [
@@ -615,8 +614,8 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Playa de Choshuenco | Cómo llegar y qué ver",
     "metaDescription": "La playa del pueblo de Choshuenco se abre a la ribera oriental del lago Panguipulli.",
     "intro": "La playa del pueblo de Choshuenco se abre a la ribera oriental del lago Panguipulli.",
-    "photo": "https://www.playasdechile.com/wp-content/uploads/2024/01/playa-choshuenco.jpg",
-    "photoCredit": "https://www.playasdechile.com/playa-choshuenco/",
+    "photo": "/nearby/playa-choshuenco.webp",
+    "photoCredit": "https://www.diariolagoranco.cl/noticia/turismo/2024/05/localidad-de-panguipulli-compite-para-ser-mejor-pueblo-turistico-del-mundo",
     "source": "https://www.playasdechile.com/playa-choshuenco/",
     "sections": [
       {
@@ -670,7 +669,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Reserva Nacional Mocho-Choshuenco | Cómo llegar y qué ver",
     "metaDescription": "La reserva protege el paisaje de montaña alrededor del macizo Mocho-Choshuenco.",
     "intro": "La reserva protege el paisaje de montaña alrededor del macizo Mocho-Choshuenco.",
-    "photo": "https://d1xye9c95qvk7k.cloudfront.net/photos/27_MOCHO_CHOSHUENCO/3.webp",
+    "photo": "/nearby/reserva-mocho-choshuenco.webp",
     "photoCredit": "https://www.pasesparques.cl/es/parks/mocho-choshuenco",
     "source": "https://www.conaf.cl/parque_nacionales/reserva-nacional-mocho-choshuenco/",
     "mapQuery": "Acceso Reserva Nacional Mocho Choshuenco sector Enco, Panguipulli, Chile",
@@ -726,7 +725,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Salto Huilo Huilo | Cómo llegar y qué ver",
     "metaDescription": "El río cae entre paredes rocosas en este salto de la Reserva Biológica Huilo Huilo.",
     "intro": "El río cae entre paredes rocosas en este salto de la Reserva Biológica Huilo Huilo.",
-    "photo": "https://huilohuilo.com/content/uploads/2025/01/Salto-Huilo-Huilo-Carmen-Neira-scaled.jpg",
+    "photo": "/nearby/salto-huilo-huilo.webp",
     "photoCredit": "https://huilohuilo.com/en/salto-huilo-huilo-carmen-neira-2/",
     "source": "https://huilohuilo.com/en/salto-huilo-huilo-carmen-neira-2/",
     "mapQuery": "Portal Salto Huilo Huilo, Neltume, Chile",
@@ -782,7 +781,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Centro Cultural Museo y Memoria de Neltume | Cómo llegar y qué ver",
     "metaDescription": "El museo comunitario reúne testimonios sobre la vida obrera, la historia maderera y la memoria de Neltume.",
     "intro": "El museo comunitario reúne testimonios sobre la vida obrera, la historia maderera y la memoria de Neltume.",
-    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/79/bc/12/caption.jpg",
+    "photo": "/nearby/museo-memoria-neltume.webp",
     "photoCredit": "https://www.tripadvisor.co.za/Attraction_Review-g2017359-d2664577-Reviews-Neltume_Cultural_Center_Museum_and_Memorial-Neltume_Los_Rios_Region.html",
     "source": "https://www.museoneltume.cl/wp-content/uploads/2023/03/INFORME-GESTION-2022-FINAL-CCMMN.pdf#page=52",
     "sections": [
@@ -837,7 +836,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Embarcadero de Puerto Fuy | Cómo llegar y qué ver",
     "metaDescription": "El embarcadero de Puerto Fuy une el camino terrestre con la ruta de barcaza por el lago Pirihueico.",
     "intro": "El embarcadero de Puerto Fuy une el camino terrestre con la ruta de barcaza por el lago Pirihueico.",
-    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/d5/5c/bb/barcaza-hua-hum.jpg",
+    "photo": "/nearby/embarcadero-puerto-fuy.webp",
     "photoCredit": "https://www.tripadvisor.com.br/Attraction_Review-g1572349-d12096004-Reviews-Hua_Hum_Ferry-Puerto_Fuy_Los_Rios_Region.html",
     "source": "https://municipalidadpanguipulli.cl/archivos/47090",
     "sections": [
@@ -892,10 +891,9 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Lago Neltume | Cómo llegar y qué ver",
     "metaDescription": "El lago Neltume forma una cuenca propia entre laderas boscosas, separada del poblado llamado Neltume.",
     "intro": "El lago Neltume forma una cuenca propia entre laderas boscosas, separada del poblado llamado Neltume.",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Lago_Neltume_y_volc%C3%A1n_Choshuenco.JPG",
-    "photoCredit": "https://commons.wikimedia.org/wiki/File:Lago_Neltume_y_volc%C3%A1n_Choshuenco.JPG",
+    "photo": "/nearby/lago-neltume.webp",
+    "photoCredit": "https://www.diariofutrono.cl/noticia/biodiversidad/2017/02/en-panguipulli-realizaran-dos-dias-de-navegacion-ancestral-en-lago-neltume",
     "source": "https://sietelagos.cl/localidades-y-atractivos/",
-    "photoCreditLabel": "Lin linao (CC BY-SA 3.0)",
     "mapQuery": "Lago Neltume, Panguipulli, Chile",
     "sections": [
       {
@@ -949,7 +947,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Costanera de Villarrica | Cómo llegar y qué ver",
     "metaDescription": "La costanera de Villarrica recorre alrededor de 1,8 km junto al lago con espacios peatonales y ciclovía.",
     "intro": "La costanera de Villarrica recorre alrededor de 1,8 km junto al lago con espacios peatonales y ciclovía.",
-    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1516649734/11537933.jpg",
+    "photo": "/nearby/costanera-villarrica.webp",
     "photoCredit": "https://www.visitvillarrica.cl/que-visitar/costanera-1516640066_1516649734/",
     "source": "https://www.visitvillarrica.cl/que-visitar/costanera-1516640066_1516649734/",
     "sections": [
@@ -1004,7 +1002,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Catedral de Villarrica | Cómo llegar y qué ver",
     "metaDescription": "La Catedral de Villarrica es la parroquia del Sagrado Corazón de Jesús, una parada del circuito urbano del centro.",
     "intro": "La Catedral de Villarrica es la parroquia del Sagrado Corazón de Jesús, una parada del circuito urbano del centro.",
-    "photo": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/ac/f3/62/catedral-de-villarrica.jpg?h=1200&s=1&w=1200",
+    "photo": "/nearby/catedral-villarrica.webp",
     "photoCredit": "https://ar.tripadvisor.com/Attraction_Review-g294303-d3264814-Reviews-Catedral_de_Villarrica-Villarrica_Araucania_Region.html",
     "source": "https://www.visitvillarrica.cl/que-visitar/catedral-de-villarrica-parroquia-sagrado-corazon-de-jesus-1516649533_1551876697/",
     "sections": [
@@ -1059,7 +1057,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Mercado Fritz | Cómo llegar y qué ver",
     "metaDescription": "El Mercado Fritz reúne venta de productos locales, artesanía y oferta gastronómica en Villarrica.",
     "intro": "El Mercado Fritz reúne venta de productos locales, artesanía y oferta gastronómica en Villarrica.",
-    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1516649617/1517438473.jpg",
+    "photo": "/nearby/mercado-fritz.webp",
     "photoCredit": "https://www.visitvillarrica.cl/que-visitar/mercado-fritz-1516640066_1516649617/",
     "source": "https://www.visitvillarrica.cl/xpdinam/db/archivos/1626899168/1746804574/Guia_turismo_accesible.pdf.pdf#page=23",
     "sections": [
@@ -1114,7 +1112,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Museo Histórico y Arqueológico de Villarrica | Cómo llegar y qué ver",
     "metaDescription": "La colección municipal permite conocer el pasado de Villarrica a través de piezas históricas y arqueológicas.",
     "intro": "La colección municipal permite conocer el pasado de Villarrica a través de piezas históricas y arqueológicas.",
-    "photo": "https://tinterohistorico.files.wordpress.com/2019/07/museo_entrada.png?w=768",
+    "photo": "/nearby/museo-historico-arqueologico-villarrica.webp",
     "photoCredit": "https://tinterohistorico.com/2019/07/31/los-tesoros-ocultos-de-villarrica/",
     "source": "https://www.visitvillarrica.cl/xpdinam/db/archivos/1626899168/1746804574/Guia_turismo_accesible.pdf.pdf#page=22",
     "sections": [
@@ -1169,7 +1167,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Ojos del Caburgua | Cómo llegar y qué ver",
     "metaDescription": "Los afloramientos subterráneos del lago Caburgua alimentan pequeñas cascadas y pozas entre árboles.",
     "intro": "Los afloramientos subterráneos del lago Caburgua alimentan pequeñas cascadas y pozas entre árboles.",
-    "photo": "https://www.visitarchile.com/wp-content/uploads/2023/03/Ojos-del-Caburgua-10-650x488.jpeg",
+    "photo": "/nearby/ojos-del-caburgua.webp",
     "photoCredit": "https://www.visitarchile.com/araucania/pucon/pucon-ojos-del-caburgua/",
     "source": "https://puconchile.travel/actividades/atractivos-naturales/",
     "sections": [
@@ -1224,7 +1222,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Parque Nacional Huerquehue | Cómo llegar y qué ver",
     "metaDescription": "Huerquehue combina senderos de bosque andino, lagunas y araucarias en una jornada de montaña.",
     "intro": "Huerquehue combina senderos de bosque andino, lagunas y araucarias en una jornada de montaña.",
-    "photo": "https://pub-8d55eb9cb32445ff80da33b0419c0e76.r2.dev/prod/medium_BLOG-20-PORTADA.jpg-75c88414194fbbafd194ddd2d5f33239.jpg",
+    "photo": "/nearby/parque-nacional-huerquehue.webp",
     "photoCredit": "https://turismokimen.com/salida-pedagogica/trekking-parque-nacional-huerquehue/",
     "source": "https://www.conaf.cl/parque_nacionales/parque-nacional-huerquehue/",
     "mapQuery": "Acceso Parque Nacional Huerquehue, Pucón, Chile",
@@ -1280,7 +1278,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Playa Grande de Pucón | Cómo llegar y qué ver",
     "metaDescription": "Playa Grande de Pucón abre su orilla de arena oscura al lago Villarrica, junto al centro de la ciudad.",
     "intro": "Playa Grande de Pucón abre su orilla de arena oscura al lago Villarrica, junto al centro de la ciudad.",
-    "photo": "https://exemplosde.com/wp-content/uploads/2024/03/1711324093_567_Praia-Grande-de-Pucon.jpg",
+    "photo": "/nearby/playa-grande-pucon.webp",
     "photoCredit": "https://exemplosde.com/praia-grande-de-pucon/",
     "source": "https://puconchile.travel/atractivos-de-pucon-y-alrededores/playa-grande-de-pucon/",
     "sections": [
@@ -1335,7 +1333,7 @@ export const regionalGuides: Record<string, EsGuide> = {
     "metaTitle": "Playa Blanca de Caburgua | Cómo llegar y qué ver",
     "metaDescription": "La arena clara de Playa Blanca bordea el lago Caburgua y destaca frente al agua y el bosque.",
     "intro": "La arena clara de Playa Blanca bordea el lago Caburgua y destaca frente al agua y el bosque.",
-    "photo": "https://www.worldinprint.com/p/191/white-sand-beach-lago-caburga-near-pucon-9651107.jpg.webp",
+    "photo": "/nearby/playa-blanca-caburgua.webp",
     "photoCredit": "https://www.worldinprint.com/white-sand-beach-lago-caburga-near-pucon-9651107.html?srsltid=AfmBOopWA7DWxn8_-hKEvdaiR26LXz5aaeG6dwH8YsHfxB0Pyy-Bbv8Z",
     "source": "https://ssan.redsalud.gob.cl/wp-content/uploads/2025/11/INFORMACION-CABANAS-CABURGA-TEPUY.pdf#page=4",
     "sections": [

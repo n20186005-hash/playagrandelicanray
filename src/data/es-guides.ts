@@ -21,7 +21,7 @@ export interface EsGuide {
   related: string[];
   location?: string;
   mapQuery?: string;
-  mapLabel?: string;
+  departureQuery?: string;
   photo?: string;
   photoCredit?: string;
   photoCreditLabel?: string;
@@ -221,7 +221,7 @@ export const guides: Record<string, EsGuide> = {
     "h1": "Playa Chica de Licán Ray",
     "intro": "La orilla oriental de Licán Ray empieza al pie de la península Ziwilwe, junto al embarcadero, y continúa hacia el estero Melilahuén. Desde la costanera se distingue el Escorial al otro lado del agua.",
     "location": "Costanera Felipe Manquel, Licán Ray, Villarrica",
-    "photo": "https://www.visitarchile.com/wp-content/uploads/2023/01/Playa-Chica-Lican-Ray..jpeg",
+    "photo": "/nearby/playa-chica-lican-ray.webp",
     "photoCredit": "https://www.visitarchile.com/araucania/lican-ray/lican-ray-playa-chica/",
     "source": "https://www.visitvillarrica.cl/lican-ray/playa-chica-1516748328_1516749015/",
     "sections": [
@@ -276,7 +276,7 @@ export const guides: Record<string, EsGuide> = {
     "h1": "Península Ziwilwe de Licán Ray",
     "intro": "Ziwilwe se interna en el lago Calafquén entre Playa Grande y Playa Chica. Los senderos suben entre arrayanes y lingues hacia dos miradores que muestran el pueblo, el lago y sus islotes.",
     "location": "Acceso por Costanera Felipe Manquel, Licán Ray, Villarrica",
-    "photo": "https://static.wixstatic.com/media/4b5ffb_79aa7c747b2748dea34fb7a9ac21e8d2~mv2.jpg/v1/fill/w_900%2Ch_506%2Cal_c%2Cq_85/4b5ffb_79aa7c747b2748dea34fb7a9ac21e8d2~mv2.jpg",
+    "photo": "/nearby/peninsula-ziwilwe-lican-ray.webp",
     "photoCredit": "https://www.campingclubchile.cl/post/descubre-la-magia-de-la-pen%C3%ADnsula-de-lican-ray-en-el-coraz%C3%B3n-de-la-araucan%C3%ADa",
     "source": "https://visitvillarrica.cl/lican-ray/peninsula-1516748328_1516749044/",
     "sections": [
@@ -331,7 +331,7 @@ export const guides: Record<string, EsGuide> = {
     "h1": "Feria Libre Sausalito de Licán Ray",
     "location": "Cacique Millañanco 250, Licán Ray, Villarrica",
     "source": "https://www.visitvillarrica.cl/lican-ray/feria-sausalito-1516748328_1734529244/",
-    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1734529244/111734529838641.jpg",
+    "photo": "/nearby/feria-sausalito-lican-ray.webp",
     "photoCredit": "https://www.visitvillarrica.cl/lican-ray/feria-sausalito-1516748328_1734529244/",
     "intro": "En la Feria Libre Sausalito, los puestos de hortalizas y frutas comparten espacio con conservas, tejidos de lana y artesanía en madera.",
     "metaTitle": "Feria Libre Sausalito de Licán Ray: ubicación, visita y fotos",
@@ -385,11 +385,11 @@ export const guides: Record<string, EsGuide> = {
     "slug": "arco-de-piedra-lican-ray",
     "h1": "Arco de Piedra de Licán Ray",
     "location": "Lago Calafquén, junto a Playa Grande, Licán Ray, Villarrica",
-    "mapQuery": "Playa Grande de Licán Ray, Villarrica, Chile",
-    "mapLabel": "Ver punto de partida en Google Maps",
+    "mapQuery": "Arco de Piedra de Licán Ray, Lago Calafquén, Villarrica, Chile",
+    "departureQuery": "Playa Grande de Licán Ray, Villarrica, Chile",
     "source": "https://www.visitvillarrica.cl/que-visitar/arco-de-piedra-lican-ray-1516649512_1673531272/",
-    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1673531272/1673531755.jpg",
-    "photoCredit": "https://www.visitvillarrica.cl/que-visitar/arco-de-piedra-lican-ray-1516649512_1673531272/",
+    "photo": "/nearby/arco-de-piedra-lican-ray.webp",
+    "photoCredit": "https://www.visitarchile.com/araucania/villarrica/lugar-de-interes-geologico-68/arco-de-piedra-de-lican-ray/",
     "intro": "El Arco de Piedra se abre en una formación rocosa cubierta de vegetación a orillas del lago Calafquén. La excursión comienza en Playa Grande y continúa por agua.",
     "metaTitle": "Arco de Piedra de Licán Ray: ubicación, visita y fotos",
     "metaDescription": "El Arco de Piedra se abre en una formación rocosa cubierta de vegetación a orillas del lago Calafquén. La excursión comienza en Playa Grande y continúa por agua.",
@@ -436,15 +436,16 @@ export const guides: Record<string, EsGuide> = {
     "related": [
       "peninsula-ziwilwe-lican-ray",
       "como-llegar-playa-grande-lican-ray"
-    ]
+    ],
+    "photoCreditLabel": "RuedaDeCasino"
   },
   "mirador-pino-huacho": {
     "slug": "mirador-pino-huacho",
     "h1": "Mirador Pino Huacho",
     "location": "Sector Pinohuacho, comuna de Villarrica",
     "source": "https://www.visitvillarrica.cl/lican-ray/mirador-pino-huacho-1516748328_1734528758/",
-    "photo": "https://www.visitvillarrica.cl/xpdinam/db/imagenes/1673532616/1673532741.jpg",
-    "photoCredit": "https://www.visitvillarrica.cl/que-visitar/mirador-pino-huacho-1516640066_1673532616/",
+    "photo": "/nearby/mirador-pino-huacho.webp",
+    "photoCredit": "https://www.e-architect.com/chile/pinohuacho-observation-deck",
     "intro": "Un sendero entre coigües sube a un mirador de madera que enmarca el volcán Villarrica. Desde el sector también se abre la vista hacia los lagos Calafquén y Panguipulli.",
     "metaTitle": "Mirador Pino Huacho: ubicación, visita y fotos",
     "metaDescription": "Un sendero entre coigües sube a un mirador de madera que enmarca el volcán Villarrica. Desde el sector también se abre la vista hacia los lagos Calafquén y Panguipulli.",
@@ -501,7 +502,7 @@ export const guides: Record<string, EsGuide> = {
     "intro": "Al final de Cacique Cariman se encuentra la primera iglesia de Licán Ray, una capilla de 1910 que conserva la línea de madera y tejuelas descrita por la guía municipal.",
     "location": "Final de calle Cacique Cariman, Licán Ray, Villarrica",
     "mapQuery": "Convento Reina de los Ángeles Mater Dei, Licán Ray, Villarrica, Chile",
-    "photo": "https://www.visitarchile.com/wp-content/uploads/2024/03/Iglesia-San-Francisco-de-Lican-Ray-650x488.jpg",
+    "photo": "/nearby/iglesia-san-francisco-lican-ray.webp",
     "photoCredit": "https://www.visitarchile.com/araucania/villarrica/arquitectura-68/iglesia-san-francisco-de-lican-ray/",
     "source": "https://www.visitvillarrica.cl/lican-ray/iglesia-san-francisco-1516748328_1516748925/",
     "sections": [
