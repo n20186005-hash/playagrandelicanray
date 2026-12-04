@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SubGuide from '../../components/SubGuide.astro';
 import { guides } from '../../data/es-guides';
+import { visitDetails } from '../../data/visit-details';
+import { practicalDetails } from '../../data/practical-details';
 
 export function getStaticPaths() {
   return Object.values(guides).map((g) => ({
@@ -11,6 +13,11 @@ export function getStaticPaths() {
 }
 
 const { guide } = Astro.props;
+const detail = visitDetails[guide.slug];
+const practical = practicalDetails[guide.slug];
+const faqs = detail && practical
+  ? [...guide.faqs.filter((item) => item.q !== '¿Qué distingue este lugar?'), detail.faq, practical.faq]
+  : guide.faqs;
 ---
 
 <BaseLayout
@@ -18,7 +25,7 @@ const { guide } = Astro.props;
   description={guide.metaDescription}
   path={guide.slug}
   esOnly
-  faqItems={guide.faqs}
+  faqItems={faqs}
 >
-  <SubGuide guide={guide} />
+  <SubGuide guide={guide} {detail} {practical} {faqs} />
 </BaseLayout>

@@ -1,6 +1,10 @@
 ---
 import { guides } from '../data/es-guides';
 const list = Object.values(guides);
+const groups = [
+  { title: 'Guías de Playa Grande', items: list.filter((guide) => !guide.location) },
+  { title: 'Lugares para visitar cerca de Licán Ray', items: list.filter((guide) => guide.location) },
+];
 ---
 
 <section class="section-padding" style="background: var(--bg-tertiary);">
@@ -12,17 +16,22 @@ const list = Object.values(guides);
         Información práctica para llegar, conocer el puente flotante, comparar las playas y aprovechar el pueblo y el lago.
       </p>
     </div>
-    <div class="grid md:grid-cols-2 gap-6">
-      {list.map((g) => (
-        <a
-          href={`/es/${g.slug}`}
-          class="block rounded-2xl p-6 border hover:opacity-90 transition"
-          style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);"
-        >
-          <h3 class="font-display text-xl font-semibold mb-2" style="color: var(--text-primary);">{g.h1}</h3>
-          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">{g.metaDescription}</p>
-        </a>
-      ))}
-    </div>
+    {groups.map((group) => (
+      <section class="mb-10">
+        <h3 class="font-display text-2xl font-semibold mb-4">{group.title}</h3>
+        <div class="grid md:grid-cols-2 gap-6">
+          {group.items.map((g) => (
+            <a
+              href={`/es/${g.slug}`}
+              class="block rounded-2xl p-6 border hover:opacity-90 transition"
+              style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);"
+            >
+              <h4 class="font-display text-xl font-semibold mb-2" style="color: var(--text-primary);">{g.h1}</h4>
+              <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">{g.metaDescription}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
   </div>
 </section>

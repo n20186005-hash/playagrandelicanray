@@ -1,12 +1,21 @@
 ---
 import type { EsGuide } from '../data/es-guides';
 import { guides } from '../data/es-guides';
+import type { visitDetails } from '../data/visit-details';
+import type { practicalDetails } from '../data/practical-details';
 
 interface Props {
   guide: EsGuide;
+  detail?: (typeof visitDetails)[string];
+  practical?: (typeof practicalDetails)[string];
+  faqs: EsGuide['faqs'];
 }
 
-const { guide } = Astro.props;
+const { guide, detail, practical, faqs } = Astro.props;
+const mapSearch = (query: string) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+const mapUrl = guide.location ? mapSearch(guide.mapQuery ?? `${guide.h1}, ${guide.location}, Chile`) : null;
+const departureUrl = guide.departureQuery ? mapSearch(guide.departureQuery) : null;
 const related = (guide.related ?? [])
   .map((slug) => ({ slug, title: guides[slug]?.h1 ?? slug }))
   .filter((r) => r.title !== r.slug);
@@ -21,21 +30,106 @@ const related = (guide.related ?? [])
     </nav>
 
     <h1 class="font-display text-3xl sm:text-5xl font-bold mb-4" style="color: var(--text-primary);">{guide.h1}</h1>
-    <p class="text-lg leading-relaxed mb-10" style="color: var(--text-secondary);">{guide.intro}</p>
+    {practical ? (
+      <div class="mb-5">
+        <p class="text-lg leading-relaxed" style="color: var(--text-secondary);">{practical.kind} · {guide.location}</p>
+        <p class="mt-2 text-sm leading-relaxed">{practical.hours}</p>
+        {practical.rating && <p class="mt-2 text-sm"><a href={practical.rating.source}>{practical.rating.label}</a> · Google Travel, consulta del 4 de diciembre de 2026</p>}
+      </div>
+    ) : <p class="text-lg leading-relaxed mb-10" style="color: var(--text-secondary);">{guide.intro}</p>}
 
+    {mapUrl && (
+      <a href={mapUrl} class="inline-block mb-8" style="color: var(--accent);">
+        Ver {guide.h1} en Google Maps
+      </a>
+    )}
+
+    {detail && practical && (
+      <section class="mb-8">
+        <h2 class="font-display text-2xl font-semibold mb-3">Explora {guide.h1}</h2>
+        <p class="leading-relaxed">{guide.intro}</p>
+        <h3 class="font-semibold mt-4 mb-2">Consejos para la visita</h3>
+        <p class="leading-relaxed">{detail.tip}</p>
+      </section>
+    )}
+    {detail && (
+      <section class="mb-10 p-6 rounded-2xl border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
+        <h2 class="font-display text-2xl font-semibold mb-3">Acerca de {guide.h1}</h2>
+        <p class="leading-relaxed">{detail.management}</p>
+        <p class="leading-relaxed mt-3">{detail.context}</p>
+        <a href={detail.managementSource ?? guide.source} class="inline-block mt-3 text-sm" style="color: var(--accent);">Fuente de información</a>
+      </section>
+    )}
+
+    {guide.photo && (
+      <figure class="mb-10">
+        <img src={guide.photo} alt={guide.h1} class="w-full rounded-2xl" loading="lazy" />
+        {guide.photoCredit && <figcaption class="mt-2 text-sm"><a href={guide.photoCredit}>{guide.photoCreditLabel ?? 'Fuente de la fotografía'}</a></figcaption>}
+      </figure>
+    )}
+    {guide.source && <p class="mb-8"><a href={guide.source} style="color: var(--accent);">Información de la visita</a></p>}
+    {practical && (
+      <div class="space-y-8 mb-8">
+        <section>
+          <h2 class="font-display text-2xl font-semibold mb-3">Información básica</h2>
+          <table class="w-full text-left border-collapse">
+            <tbody>
+              <tr class="border-b border-current/20"><th scope="row" class="py-2 pr-4">Lugar</th><td>{guide.h1}</td></tr>
+              <tr class="border-b border-current/20"><th scope="row" class="py-2 pr-4">Tipo</th><td>{practical.kind}</td></tr>
+              <tr class="border-b border-current/20"><th scope="row" class="py-2 pr-4">Ubicación</th><td>{guide.location}, Chile</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section>
+          <h2 class="font-display text-2xl font-semibold mb-3">Horario de visita</h2>
+          <p class="leading-relaxed">{practical.hours}</p>
+        </section>
+        <section>
+          <h2 class="font-display text-2xl font-semibold mb-3">Entrada y tarifas</h2>
+          <p class="leading-relaxed">{practical.fee}</p>
+          <a href={practical.source ?? guide.source} class="inline-block mt-2" style="color: var(--accent);">Información de acceso y visita</a>
+        </section>
+      </div>
+    )}
     <div class="space-y-8">
       {guide.sections.map((s) => (
         <div>
           <h2 class="font-display text-2xl font-semibold mb-3" style="color: var(--text-primary);">{s.heading}</h2>
-          <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{s.body}</p>
+          {detail && (s.heading === 'Recorrido' || s.heading.startsWith('Recorrido por') || s.heading === 'Paseo a pie') ? (
+            <ol class="list-decimal pl-5 space-y-2 leading-relaxed" style="color: var(--text-secondary);">
+              {s.body.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÜÑ])/u).map((step) => <li>{step}</li>)}
+            </ol>
+          ) : (
+            <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{s.body}</p>
+          )}
         </div>
       ))}
     </div>
 
+    {practical && (
+      <div class="mt-10 space-y-8">
+        <section>
+          <h2 class="font-display text-2xl font-semibold mb-3">Qué tener en cuenta</h2>
+          <p class="leading-relaxed">{practical.notice}</p>
+        </section>
+        <section>
+          <h2 class="font-display text-2xl font-semibold mb-3">Dónde alojarse</h2>
+          <p class="leading-relaxed">{practical.stay}</p>
+        </section>
+        {mapUrl && (
+          <section>
+            <h2 class="font-display text-2xl font-semibold mb-3">Opiniones de visitantes</h2>
+            {practical.reviews && <p class="leading-relaxed">{practical.reviews}</p>}
+            <a href={mapUrl} class="inline-block mt-2" style="color: var(--accent);">Buscar {guide.h1} y consultar sus reseñas en Google Maps</a>
+          </section>
+        )}
+      </div>
+    )}
+
     <div class="mt-12 rounded-2xl p-6 border" style="background: var(--bg-tertiary); border-color: var(--border-color);">
       <h2 class="font-display text-2xl font-semibold mb-5" style="color: var(--text-primary);">Preguntas frecuentes</h2>
       <div class="space-y-5">
-        {guide.faqs.map((f) => (
+        {faqs.map((f) => (
           <div>
             <h3 class="font-semibold mb-1" style="color: var(--text-primary);">{f.q}</h3>
             <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{f.a}</p>
@@ -43,6 +137,19 @@ const related = (guide.related ?? [])
         ))}
       </div>
     </div>
+
+    {mapUrl && (
+      <section class="mt-10">
+        <h2 class="font-display text-2xl font-semibold mb-3">Ubicación y mapa</h2>
+        <p>{guide.location}</p>
+        <a href={mapUrl} class="inline-block mt-2" style="color: var(--accent);">
+          {guide.h1} en Google Maps
+        </a>
+        {departureUrl && (
+          <p class="mt-2"><a href={departureUrl} style="color: var(--accent);">Embarque en Playa Grande de Licán Ray</a></p>
+        )}
+      </section>
+    )}
 
     {related.length > 0 && (
       <div class="mt-12">
