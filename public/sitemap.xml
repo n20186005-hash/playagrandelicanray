@@ -2,67 +2,160 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://playagrandelicanray.com/es</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh"/>
-    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es"/>
+    <loc>https://playagrandelicanray.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/en</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh"/>
-    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es"/>
+    <loc>https://playagrandelicanray.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/zh</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh"/>
-    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es"/>
+    <loc>https://playagrandelicanray.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/arn</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh"/>
-    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es"/>
+    <loc>https://playagrandelicanray.com/arn/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playagrandelicanray.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playagrandelicanray.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://playagrandelicanray.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="arn" href="https://playagrandelicanray.com/arn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/"/>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/es/como-llegar-playa-grande-lican-ray</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/como-llegar-playa-grande-lican-ray"/>
+    <loc>https://playagrandelicanray.com/es/como-llegar-playa-grande-lican-ray/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/como-llegar-playa-grande-lican-ray/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/es/puente-flotante-lican-ray</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/puente-flotante-lican-ray"/>
+    <loc>https://playagrandelicanray.com/es/puente-flotante-lican-ray/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/puente-flotante-lican-ray/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/es/playa-grande-vs-playa-chica-lican-ray</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/playa-grande-vs-playa-chica-lican-ray"/>
+    <loc>https://playagrandelicanray.com/es/playa-grande-vs-playa-chica-lican-ray/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/playa-grande-vs-playa-chica-lican-ray/"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://playagrandelicanray.com/es/que-hacer-en-lican-ray</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/que-hacer-en-lican-ray"/>
+    <loc>https://playagrandelicanray.com/es/que-hacer-en-lican-ray/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playagrandelicanray.com/es/que-hacer-en-lican-ray/"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/arco-de-piedra-lican-ray/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/casona-cultural-panguipulli/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/catedral-villarrica/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/costanera-panguipulli/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/costanera-villarrica/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/embarcadero-puerto-fuy/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/feria-sausalito-lican-ray/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/iglesia-san-francisco-lican-ray/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/lago-neltume/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/lago-pellaifa/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/mercado-fritz/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/mirador-pino-huacho/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/museo-historico-arqueologico-villarrica/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/museo-memoria-neltume/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/ojos-del-caburgua/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/parque-nacional-huerquehue/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/parroquia-san-sebastian-panguipulli/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/peninsula-ziwilwe-lican-ray/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/playa-blanca-caburgua/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/playa-chica-lican-ray/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/playa-choshuenco/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/playa-conaripe/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/playa-grande-pucon/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/playa-pucura/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/plaza-de-armas-lican-ray/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/reserva-mocho-choshuenco/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/salto-huilo-huilo/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/termas-conaripe/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/termas-el-rincon/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/termas-martini/</loc>
+  </url>
+  <url>
+    <loc>https://playagrandelicanray.com/es/termas-vergara/</loc>
   </url>
 </urlset>

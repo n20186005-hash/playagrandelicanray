@@ -24,7 +24,7 @@ const { title, description, path = '', noindex = false, esOnly = false, faqItems
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = esOnly
-  ? { es: `https://playagrandelicanray.com/es${path ? '/' + path : ''}`, xDefault: `https://playagrandelicanray.com/es${path ? '/' + path : ''}` }
+  ? { es: `https://playagrandelicanray.com/es${path ? '/' + path : ''}/`, xDefault: `https://playagrandelicanray.com/es${path ? '/' + path : ''}/` }
   : buildAlternates(path);
 const canonical = alts[lang] ?? alts.es;
 const { messages } = getI18n(Astro.url);
@@ -58,7 +58,7 @@ const breadcrumbJsonLd = esOnly
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': 'https://playagrandelicanray.com/es' },
+        { '@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': 'https://playagrandelicanray.com/es/' },
         { '@type': 'ListItem', 'position': 2, 'name': title, 'item': canonical },
       ],
     }
