@@ -18,6 +18,7 @@ const { guide } = Astro.props;
   description={guide.metaDescription}
   path={guide.slug}
   esOnly
+  noindex={Boolean(guide.location)}
   faqItems={guide.faqs}
 >
   <SubGuide guide={guide} />
