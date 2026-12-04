@@ -1,19 +1,29 @@
 ---
 import { guides } from '../data/es-guides';
+import { localizedGuides } from '../data/guide-locales';
+const { lang = 'es' } = Astro.props as { lang?: 'es' | 'en' | 'zh' };
 const list = Object.values(guides);
-const groups = [
+const heading = {
+  es: ['Guías de Licán Ray', 'Planifica mejor tu visita', 'Información práctica para llegar, conocer el puente flotante, comparar las playas y aprovechar el pueblo y el lago.'],
+  en: ['Licán Ray travel guides', 'Plan your visit', 'Explore lakeside walks, beaches, cultural landmarks and nearby hot springs.'],
+  zh: ['利坎雷旅游指南', '规划你的行程', '查找湖边步道、海滩、文化景点及周边温泉的游览信息。'],
+}[lang];
+const groups = lang === 'es' ? [
   { title: 'Guías de Playa Grande', items: list.filter((guide) => !guide.location) },
   { title: 'Lugares para visitar cerca de Licán Ray', items: list.filter((guide) => guide.location) },
-];
+] : [{
+  title: lang === 'en' ? 'Places to visit near Licán Ray' : '利坎雷周边游览',
+  items: Object.values(localizedGuides[lang]).map(({ guide }) => guide),
+}];
 ---
 
 <section class="section-padding" style="background: var(--bg-tertiary);">
   <div class="max-w-6xl mx-auto px-4">
     <div class="max-w-3xl mx-auto text-center mb-10">
-      <p class="text-xs uppercase tracking-[0.22em] mb-3" style="color: var(--accent);">Guías de Licán Ray</p>
-      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-4" style="color: var(--text-primary);">Planifica mejor tu visita</h2>
+      <p class="text-xs uppercase tracking-[0.22em] mb-3" style="color: var(--accent);">{heading[0]}</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-4" style="color: var(--text-primary);">{heading[1]}</h2>
       <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">
-        Información práctica para llegar, conocer el puente flotante, comparar las playas y aprovechar el pueblo y el lago.
+        {heading[2]}
       </p>
     </div>
     {groups.map((group) => (
@@ -22,7 +32,7 @@ const groups = [
         <div class="grid md:grid-cols-2 gap-6">
           {group.items.map((g) => (
             <a
-              href={`/es/${g.slug}`}
+              href={`/${lang}/${g.slug}/`}
               class="block rounded-2xl p-6 border hover:opacity-90 transition"
               style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);"
             >

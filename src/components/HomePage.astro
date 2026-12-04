@@ -25,5 +25,5 @@ const { messages, lang } = getI18n(Astro.url);
   <FeaturedQuotes />
   <Reviews />
   <FAQ />
-  {lang === 'es' && <RelatedGuides />}
+  {(lang === 'es' || lang === 'en' || lang === 'zh') && <RelatedGuides {lang} />}
 </BaseLayout>

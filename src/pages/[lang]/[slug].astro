@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SubGuide from '../../components/SubGuide.astro';
+import { guides } from '../../data/es-guides';
+import { guideFor, guideLocales } from '../../data/guide-locales';
+
+export function getStaticPaths() {
+  return Object.keys(guides).flatMap((slug) => guideLocales(slug).map((lang) => ({
+    params: { lang, slug },
+    props: { ...guideFor(slug, lang), lang, availableGuideLocales: guideLocales(slug) },
+  })));
+}
+
+const { guide, detail, practical, lang, availableGuideLocales } = Astro.props;
+const faqs = detail && practical
+  ? [...guide.faqs.filter((item) => item.q !== '¿Qué distingue este lugar?'), detail.faq, practical.faq]
+  : guide.faqs;
+---
+
+<BaseLayout
+  title={guide.metaTitle}
+  description={guide.metaDescription}
+  path={guide.slug}
+  esOnly={availableGuideLocales.length === 1}
+  availableGuideLocales={availableGuideLocales.length > 1 ? availableGuideLocales : undefined}
+  faqItems={faqs}
+>
+  <SubGuide {lang} guide={guide} {detail} {practical} {faqs} />
+</BaseLayout>
