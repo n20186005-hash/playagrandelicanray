@@ -10,6 +10,7 @@ export default defineConfig({
     locales: ['es', 'en', 'zh', 'arn'],
     routing: {
       prefixDefaultLocale: true,
+      redirectToDefaultLocale: false,
     },
   },
   vite: {

@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from './Hero.astro';
+import Intro from './Intro.astro';
+import Transport from './Transport.astro';
+import EssentialGuide from './EssentialGuide.astro';
+import InfoSection from './InfoSection.astro';
+import Gallery from './Gallery.astro';
+import FeaturedQuotes from './FeaturedQuotes.astro';
+import Reviews from './Reviews.astro';
+import FAQ from './FAQ.astro';
+import RelatedGuides from './RelatedGuides.astro';
+import { getI18n } from '../i18n/ui';
+
+const { messages, lang } = getI18n(Astro.url);
+---
+
+<BaseLayout title={messages.meta.title} description={messages.meta.description} path="">
+  <Hero />
+  <Intro />
+  <Transport />
+  <EssentialGuide />
+  <InfoSection />
+  <Gallery />
+  <FeaturedQuotes />
+  <Reviews />
+  <FAQ />
+  {lang === 'es' && <RelatedGuides />}
+</BaseLayout>
